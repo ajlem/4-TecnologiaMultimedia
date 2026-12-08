@@ -1,0 +1,343 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Quiz",
+  "name": "Quiz sobre Mallorca",
+  "about": "Naturaleza, historia, gastronomía, geografía y fauna de Mallorca",
+  "hasPart": [
+    {
+      "@type": "Question",
+      "name": "¿Cuál es la montaña más alta de Mallorca?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Puig Major" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Puig Major" },
+        { "@type": "Answer", "text": "Puig de Massanella" },
+        { "@type": "Answer", "text": "Sa Dragonera" },
+        { "@type": "Answer", "text": "Puig Tomir" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué civilización construyó los talayots?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Cultura talayótica" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Romanos" },
+        { "@type": "Answer", "text": "Fenicios" },
+        { "@type": "Answer", "text": "Cultura talayótica" },
+        { "@type": "Answer", "text": "Árabes" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es el dulce típico más famoso de Mallorca?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ensaimada" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Turrón" },
+        { "@type": "Answer", "text": "Ensaimada" },
+        { "@type": "Answer", "text": "Churros" },
+        { "@type": "Answer", "text": "Panellets" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es la capital de Mallorca?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Palma" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Inca" },
+        { "@type": "Answer", "text": "Manacor" },
+        { "@type": "Answer", "text": "Palma" },
+        { "@type": "Answer", "text": "Sóller" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué animal es endémico de Mallorca?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ferreret (rana balear)" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Lince ibérico" },
+        { "@type": "Answer", "text": "Ferreret (rana balear)" },
+        { "@type": "Answer", "text": "Oso pardo" },
+        { "@type": "Answer", "text": "Lobo ibérico" }
+      ]
+    },
+
+    {
+      "@type": "Question",
+      "name": "¿Qué sierra atraviesa Mallorca?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sierra de Tramuntana" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Sierra Nevada" },
+        { "@type": "Answer", "text": "Sierra de Guadarrama" },
+        { "@type": "Answer", "text": "Sierra de Tramuntana" },
+        { "@type": "Answer", "text": "Pirineos" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿En qué año fue conquistada Mallorca por Jaime I?",
+      "acceptedAnswer": { "@type": "Answer", "text": "1229" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "1212" },
+        { "@type": "Answer", "text": "1229" },
+        { "@type": "Answer", "text": "1300" },
+        { "@type": "Answer", "text": "1492" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué embutido típico mallorquín es de color rojo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sobrasada" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Chorizo" },
+        { "@type": "Answer", "text": "Sobrasada" },
+        { "@type": "Answer", "text": "Salchichón" },
+        { "@type": "Answer", "text": "Butifarra" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es una famosa playa de aguas turquesas en Mallorca?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Es Trenc" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "La Concha" },
+        { "@type": "Answer", "text": "Es Trenc" },
+        { "@type": "Answer", "text": "Barceloneta" },
+        { "@type": "Answer", "text": "Bolonia" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué ave es común en los acantilados de Mallorca?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Halcón peregrino" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Pingüino" },
+        { "@type": "Answer", "text": "Halcón peregrino" },
+        { "@type": "Answer", "text": "Avestruz" },
+        { "@type": "Answer", "text": "Colibrí" }
+      ]
+    },
+
+    {
+      "@type": "Question",
+      "name": "¿Qué parque natural se encuentra en el noreste de Mallorca?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Parque Natural de S'Albufera" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Doñana" },
+        { "@type": "Answer", "text": "S'Albufera" },
+        { "@type": "Answer", "text": "Teide" },
+        { "@type": "Answer", "text": "Ordesa" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué catedral famosa está en Palma?",
+      "acceptedAnswer": { "@type": "Answer", "text": "La Seu" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Sagrada Familia" },
+        { "@type": "Answer", "text": "La Seu" },
+        { "@type": "Answer", "text": "Mezquita de Córdoba" },
+        { "@type": "Answer", "text": "Giralda" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué plato típico incluye pan, tomate y aceite?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Pa amb oli" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Gazpacho" },
+        { "@type": "Answer", "text": "Pa amb oli" },
+        { "@type": "Answer", "text": "Paella" },
+        { "@type": "Answer", "text": "Fabada" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué isla pequeña está cerca de Mallorca y es parque natural?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sa Dragonera" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Ibiza" },
+        { "@type": "Answer", "text": "Formentera" },
+        { "@type": "Answer", "text": "Sa Dragonera" },
+        { "@type": "Answer", "text": "Menorca" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué reptil es común en Mallorca?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Lagartija balear" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Cocodrilo" },
+        { "@type": "Answer", "text": "Lagartija balear" },
+        { "@type": "Answer", "text": "Iguana gigante" },
+        { "@type": "Answer", "text": "Dragón de Komodo" }
+      ]
+    },
+
+    {
+      "@type": "Question",
+      "name": "¿Qué valle es famoso por sus naranjos?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sóller" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Inca" },
+        { "@type": "Answer", "text": "Sóller" },
+        { "@type": "Answer", "text": "Campos" },
+        { "@type": "Answer", "text": "Llucmajor" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué cultura introdujo sistemas de regadío avanzados?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Árabe" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Romana" },
+        { "@type": "Answer", "text": "Árabe" },
+        { "@type": "Answer", "text": "Griega" },
+        { "@type": "Answer", "text": "Cartaginesa" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué licor típico mallorquín es herbal?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Hierbas mallorquinas" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Anís" },
+        { "@type": "Answer", "text": "Hierbas mallorquinas" },
+        { "@type": "Answer", "text": "Orujo" },
+        { "@type": "Answer", "text": "Cava" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es el clima predominante en Mallorca?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Mediterráneo" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Desértico" },
+        { "@type": "Answer", "text": "Mediterráneo" },
+        { "@type": "Answer", "text": "Polar" },
+        { "@type": "Answer", "text": "Tropical húmedo" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué mamífero marino se puede ver cerca de Mallorca?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Delfín" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Ballena azul" },
+        { "@type": "Answer", "text": "Delfín" },
+        { "@type": "Answer", "text": "Foca polar" },
+        { "@type": "Answer", "text": "Morsa" }
+      ]
+    },
+
+    {
+      "@type": "Question",
+      "name": "¿Qué monasterio famoso está en la Serra de Tramuntana?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Lluc" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Montserrat" },
+        { "@type": "Answer", "text": "Lluc" },
+        { "@type": "Answer", "text": "El Escorial" },
+        { "@type": "Answer", "text": "Yuste" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué ciudad es conocida por su industria del calzado?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Inca" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Palma" },
+        { "@type": "Answer", "text": "Inca" },
+        { "@type": "Answer", "text": "Alcúdia" },
+        { "@type": "Answer", "text": "Pollença" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué sopa típica mallorquina se hace con pan y verduras?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sopas mallorquinas" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Caldo gallego" },
+        { "@type": "Answer", "text": "Sopas mallorquinas" },
+        { "@type": "Answer", "text": "Ramen" },
+        { "@type": "Answer", "text": "Minestrone" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué cabo es uno de los puntos más al norte de la isla?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Cap de Formentor" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Cabo de Gata" },
+        { "@type": "Answer", "text": "Cap de Formentor" },
+        { "@type": "Answer", "text": "Cabo Finisterre" },
+        { "@type": "Answer", "text": "Cabo Peñas" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pez es común en aguas mallorquinas?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Dorada" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Piraña" },
+        { "@type": "Answer", "text": "Dorada" },
+        { "@type": "Answer", "text": "Salmón ártico" },
+        { "@type": "Answer", "text": "Tiburón blanco" }
+      ]
+    },
+
+    {
+      "@type": "Question",
+      "name": "¿Qué cuevas son famosas por su lago subterráneo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Cuevas del Drach" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Cuevas de Altamira" },
+        { "@type": "Answer", "text": "Cuevas del Drach" },
+        { "@type": "Answer", "text": "Cuevas de Nerja" },
+        { "@type": "Answer", "text": "Cuevas de Zugarramurdi" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué puerto fue importante en la época romana?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Pollentia" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Empúries" },
+        { "@type": "Answer", "text": "Pollentia" },
+        { "@type": "Answer", "text": "Tarraco" },
+        { "@type": "Answer", "text": "Sagunto" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué fruto seco es típico en la repostería mallorquina?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Almendra" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Avellana" },
+        { "@type": "Answer", "text": "Almendra" },
+        { "@type": "Answer", "text": "Nuez pecana" },
+        { "@type": "Answer", "text": "Macadamia" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué llanura fértil ocupa gran parte del centro de Mallorca?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Es Pla" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "La Mancha" },
+        { "@type": "Answer", "text": "Es Pla" },
+        { "@type": "Answer", "text": "Campiña" },
+        { "@type": "Answer", "text": "La Vega" }
+      ]
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué insecto es clave para la polinización de almendros?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Abeja" },
+      "suggestedAnswer": [
+        { "@type": "Answer", "text": "Mosca" },
+        { "@type": "Answer", "text": "Abeja" },
+        { "@type": "Answer", "text": "Escarabajo" },
+        { "@type": "Answer", "text": "Hormiga" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ruta-pedra-sec-mallorca",
+    "name": "Ruta de Pedra en Sec - Mallorca",
+    "shortDescription": "La mítica ruta GR 221 de 185 km a través de la Serra de Tramuntana, sumergiéndose en la arquitectura de piedra seca milenaria de Mallorca.",
+    "longDescription": "Descubre el trazado épico del GR 221, una travesía de casi dos meses que atraviesa la Serra de Tramuntana desde Sant Elm hasta Pollença. Este legendario sendero catalán es un viaje a través de la historia de Mallorca, donde cada kilómetro revela la maestría constructiva de la piedra en seco. Pasarás por pueblos como Valldemossa, Deià y Sóller, cruzarás bosques mediterráneos ancestrales y disfrutarás de vistas panorámicas del mar Mediterráneo. La ruta es una ventana abierta a la técnica constructiva más característica de las Islas Baleares: muros de piedra sin mortero que han resistido siglos de erosión e intemperie. Una experiencia transformadora para todo amante del senderismo, la naturaleza y la arquitectura vernácula.",
+    "difficulty": "moderada",
+    "distanceKm": 185,
+    "durationHours": 72,
+    "sourceGeoJson": "export_mallorca.geojson",
+    "simplificationToleranceMeters": 35,
+    "pois": [
+      {
+        "id": "poi-gr221-valldemossa-center",
+        "name": "Cartuja de Valldemossa",
+        "triggerArea": {
+          "type": "circle",
+          "center": {
+            "lat": 39.7121,
+            "lng": 2.6225
+          },
+          "radiusMeters": 50
+        },
+        "narration": "Bienvenido al corazón de Valldemossa. Aquí la ruta se adentra en el bosque mediterráneo hacia el Camí de s'Arxiduc.",
+        "image": "/images/cartuja.webp"
+      },
+      {
+        "id": "poi-gr221-cami-arxiduc",
+        "name": "Camí de s'Arxiduc",
+        "triggerArea": {
+          "type": "circle",
+          "center": {
+            "lat": 39.7285,
+            "lng": 2.6358
+          },
+          "radiusMeters": 80
+        },
+        "narration": "Estás caminando sobre el sendero construido por el Archiduque Luis Salvador a finales del siglo XIX. Disfruta de las vistas sobre el mar.",
+        "image": "/images/camiarxiduc.webp"
+      },
+      {
+        "id": "poi-gr221-deia",
+        "name": "Deià - Es Clot",
+        "triggerArea": {
+          "type": "circle",
+          "center": {
+            "lat": 39.7478,
+            "lng": 2.6482
+          },
+          "radiusMeters": 100
+        },
+        "narration": "Has llegado a Deià, el pueblo de los artistas. Desde aquí la ruta desciende hacia Cala Deià para continuar por la costa.",
+        "image": "/images/esclot.webp"
+      },
+      {
+        "id": "poi-gr221-muleta",
+        "name": "Refugi de Muleta",
+        "triggerArea": {
+          "type": "circle",
+          "center": {
+            "lat": 39.7958,
+            "lng": 2.6828
+          },
+          "radiusMeters": 150
+        },
+        "narration": "Situado junto al faro de Cap Gros, este refugio ofrece una de las mejores puestas de sol de toda la Sierra de Tramuntana.",
+        "image": "/images/refugidemuleta.webp"
+      },
+      {
+        "id": "poi-gr221-soller",
+        "name": "Port de Sóller",
+        "triggerArea": {
+          "type": "circle",
+          "center": {
+            "lat": 39.7935,
+            "lng": 2.6934
+          },
+          "radiusMeters": 200
+        },
+        "narration": "Final del tramo costero. Desde aquí el GR-221 se dirige hacia el Barranc de Biniaraix, una obra maestra de la piedra en seco.",
+        "image": "/images/portdesoller.webp"
+      },
+      {
+        "id": "poi-gr221-sant-elm",
+        "name": "Sant Elm - La Trapa",
+        "triggerArea": {
+          "type": "circle",
+          "center": {
+            "lat": 39.5952,
+            "lng": 2.3615
+          },
+          "radiusMeters": 100
+        },
+        "narration": "Inicio sur de la Tramuntana. Aquí comienza el ascenso hacia las ruinas del monasterio de La Trapa con vistas a Sa Dragonera.",
+        "image": "/images/santelm.webp"
+      },
+      {
+        "id": "poi-gr221-estellencs",
+        "name": "Estellencs",
+        "triggerArea": {
+          "type": "circle",
+          "center": {
+            "lat": 39.6535,
+            "lng": 2.4815
+          },
+          "radiusMeters": 80
+        },
+        "narration": "Estellencs es uno de los pueblos más auténticos. El camino aquí transcurre entre bancales de piedra en seco y olivos milenarios.",
+        "image": "/images/estellencs.webp"
+      },
+      {
+        "id": "poi-gr221-banyalbufar",
+        "name": "Banyalbufar - Ses Animes",
+        "triggerArea": {
+          "type": "circle",
+          "center": {
+            "lat": 39.6872,
+            "lng": 2.5115
+          },
+          "radiusMeters": 60
+        },
+        "narration": "Famoso por su torre de vigilancia y sus viñedos en terrazas que bajan hasta el mar. Un punto clave de la arquitectura de piedra en seco.",
+        "image": "/images/sesanimes.webp"
+      },
+      {
+        "id": "poi-gr221-galilea",
+        "name": "Galilea",
+        "triggerArea": {
+          "type": "circle",
+          "center": {
+            "lat": 39.6105,
+            "lng": 2.5032
+          },
+          "radiusMeters": 100
+        },
+        "narration": "Estás en Galilea, el pueblo más alto de Mallorca. Desde aquí, la ruta de piedra en seco ofrece vistas espectaculares hacia la costa de Calvià antes de subir hacia el Puig de Galatzó.",
+        "image": "/images/galilea.webp"
+      },
+      {
+        "id": "poi-gr221-lluc",
+        "name": "Santuari de Lluc",
+        "triggerArea": {
+          "type": "circle",
+          "center": {
+            "lat": 39.8232,
+            "lng": 2.8842
+          },
+          "radiusMeters": 200
+        },
+        "narration": "Centro espiritual de Mallorca. Aquí convergen varios caminos de montaña y comienza el descenso final hacia Pollença.",
+        "image": "/images/santuaridelluc.webp"
+      },
+      {
+        "id": "poi-gr221-pollenca",
+        "name": "Pollença - Pont Romà",
+        "triggerArea": {
+          "type": "circle",
+          "center": {
+            "lat": 39.8812,
+            "lng": 3.0125
+          },
+          "radiusMeters": 100
+        },
+        "narration": "Punto final (o inicial) de la Ruta de Pedra en Sec. El Pont Romà marca la entrada al histórico pueblo de Pollença.",
+        "image": "/images/pontroma.webp"
+      }
+    ],
+    "photos": [
+      "/images/cartuja.webp",
+      "/images/camiarxiduc.webp",
+      "/images/esclot.webp",
+      "/images/refugidemuleta.webp",
+      "/images/portdesoller.webp",
+      "/images/santelm.webp",
+      "/images/estellencs.webp",
+      "/images/sesanimes.webp",
+      "/images/galilea.webp",
+      "/images/santuaridelluc.webp",
+      "/images/pontroma.webp",
+      "/images/cami-pedra-en-sec.webp",
+      "/images/muro-pedra-en-sec.webp"
+    ],
+    "video": "https://www.youtube.com/embed/44IcjCBG_fQ",
+    "color": "#4a7c59"
+  },
+  {
+    "id": "ruta-cami-cavalls-menorca",
+    "name": "Camí de Cavalls - Menorca",
+    "shortDescription": "Recorrido circular costero de 185 km alrededor de Menorca, el histórico camino de caballos que une calas paradisíacas con patrimonio de piedra seca.",
+    "longDescription": "El Camí de Cavalls es el sendero costero más emblemático de Menorca, un viaje de dos semanas que rodea completamente la isla tocando playas vírgenes y acantilados espectaculares. Originalmente utilizado para vigilancia contra piratas y conexión entre poblaciones costeras, hoy ofrece una perspectiva única sobre cómo la arquitectura tradicional de piedra seca se adapta al entorno litoral menorquín. Descubrirás bancales ancestrales que descienden hacia el mar, torres defensivas, y una red de muros de piedra que testimonian siglos de ocupación humana sostenible. Ideal para senderistas expertos en busca de soledad, naturaleza virgen y profunda conexión con el patrimonio cultural balear.",
+    "difficulty": "moderada",
+    "distanceKm": 185,
+    "durationHours": 70,
+    "sourceGeoJson": "export_menorca.geojson",
+    "simplificationToleranceMeters": 30,
+    "pois": [
+      {
+        "id": "poi-menorca-1",
+        "name": "Tramo histórico del Camí de Cavalls",
+        "triggerArea": {
+          "type": "circle",
+          "center": {
+            "lat": 40.0293,
+            "lng": 4.1652
+          },
+          "radiusMeters": 60
+        },
+        "narration": "Aquí puedes observar un tramo representativo del Camí de Cavalls en Menorca.",
+        "image": "/images/menorca-cami-cavalls.webp"
+      }
+    ],
+    "photos": [
+      "/images/menorca-ruta-1.webp"
+    ],
+    "video": "",
+    "color": "#3f7c85"
+  },
+  {
+    "id": "ruta-sa-pujada-ibiza",
+    "name": "Camí de sa Pujada - Ibiza",
+    "shortDescription": "Una ruta de 22 km que cubre los trazados históricos de Ibiza, combinando senderos rurales auténticos con impresionantes perspectivas del Mediterráneo.",
+    "longDescription": "El Camí de sa Pujada es una introducción perfecta a la arquitectura vernácula de las Islas Baleares. Este recorrido de ocho horas explora los caminos históricos de Ibiza, preservando la experiencia auténtica de cómo se desplazaban los ibicencos antes de las carreteras modernas. A través de terreno variado, pasarás por segmentos de piedra en seco perfectamente conservados, campos de cultivo tradicional abandonados, y puntos elevados con vistas panorámicas del mar cristalino. Es una ruta ideal para quienes buscan una experiencia cultural concentrada y accesible, perfecta para un fin de semana de senderismo contemplativo en una de las islas más emblemáticas de España.",
+    "difficulty": "facil",
+    "distanceKm": 22,
+    "durationHours": 8,
+    "sourceGeoJson": "export_ibiza.geojson",
+    "simplificationToleranceMeters": 25,
+    "pois": [
+      {
+        "id": "poi-ibiza-1",
+        "name": "Inicio de Camí de sa Pujada",
+        "triggerArea": {
+          "type": "circle",
+          "center": {
+            "lat": 38.9850,
+            "lng": 1.5334
+          },
+          "radiusMeters": 50
+        },
+        "narration": "Estás comenzando un tramo destacado de Camí de sa Pujada en Ibiza.",
+        "image": "/images/ibiza-sa-pujada.webp"
+      }
+    ],
+    "photos": [
+      "/images/ibiza-ruta-1.webp"
+    ],
+    "video": "",
+    "color": "#d17a22"
+  },
+  {
+    "id": "ruta-cami-pujada-formentera",
+    "name": "Camí de sa Pujada - Formentera",
+    "shortDescription": "Una joya de 12 km en la isla más pequeña y meridional, explorando caminos tradicionales entre acantilados y paisajes de una belleza virgen.",
+    "longDescription": "Formentera es la joya oculta de las Islas Baleares, y este Camí de sa Pujada es la puerta a su alma rural. En apenas cuatro horas de caminata, accederás a paisajes mediterráneos de rara belleza, donde la piedra en seco dibuja límites ancestrales sobre un territorio que ha permanecido casi intacto. La ruta conecta puntos históricos como el Mirador de La Mola, desde donde se contempla una perspectiva única del archipiélago balear. Perfecta para exploradores que buscan escapar del turismo masivo y sumergirse en la tranquilidad de caminos que cuentan historias de comunidades rurales sostenibles. Un respiro espiritual en una isla donde el tiempo se mueve al ritmo del mar.",
+    "difficulty": "facil",
+    "distanceKm": 12,
+    "durationHours": 4,
+    "sourceGeoJson": "export_formentera.geojson",
+    "simplificationToleranceMeters": 18,
+    "pois": [
+      {
+        "id": "poi-formentera-1",
+        "name": "Mirador de La Mola",
+        "triggerArea": {
+          "type": "circle",
+          "center": {
+            "lat": 38.6729,
+            "lng": 1.5200
+          },
+          "radiusMeters": 50
+        },
+        "narration": "Desde este punto se aprecia la red de caminos tradicionales de Formentera.",
+        "image": "/images/formentera-mola.webp"
+      }
+    ],
+    "photos": [
+      "/images/formentera-ruta-1.webp"
+    ],
+    "video": "",
+    "color": "#7b9e3b"
+  }
+]

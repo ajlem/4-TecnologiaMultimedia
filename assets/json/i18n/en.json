@@ -1,0 +1,165 @@
+{
+  "lang": "en",
+  "langLabel": "English",
+  "dir": "ltr",
+
+  "nav": {
+    "inicio": "Home",
+    "rutas": "Routes",
+    "quiz": "Quiz",
+    "nosotros": "About",
+    "contacto": "Contact",
+    "login": "Sign in",
+    "perfil": "My profile"
+  },
+
+  "hero": {
+    "kicker": "🌿 Mallorca on foot",
+    "h2_pre": "Discover",
+    "h2_em": "Mallorca",
+    "h2_post": "on foot",
+    "desc": "More than 30 marked routes through the Serra de Tramuntana, Llevant, hidden coves and inland villages. Find the perfect route for you and start exploring.",
+    "stat_rutas": "Routes",
+    "stat_niveles": "Levels",
+    "stat_senderos": "Of trails",
+    "mapa_label": "Mallorca, Balearic Islands"
+  },
+
+  "rutas": {
+    "titulo": "Routes",
+    "subtitulo_pre": "Explore our",
+    "subtitulo_em": "Available routes",
+    "desc": "Filter and find your next adventure by difficulty, area or duration.",
+    "filtros": {
+      "dificultad": "Difficulty",
+      "dificultad_todas": "All",
+      "facil": "Easy",
+      "moderada": "Moderate",
+      "dificil": "Hard",
+      "experto": "Expert",
+      "km_max": "Max km:",
+      "duracion_max": "Max duration:",
+      "horas": "h",
+      "tipo": "Type",
+      "tipo_todos": "All",
+      "circular": "Loop",
+      "lineal": "Linear",
+      "favoritos": "Favourites only",
+      "pedra_sec": "Pedra en Sec routes",
+      "reset": "Reset",
+      "reset_aria": "Reset filters"
+    },
+    "mostrando": "Showing",
+    "mostrando_rutas": "routes",
+    "pagina": "Page",
+    "de": "of",
+    "badge_pedra": "Pedra en Sec route",
+    "sin_resultados": "No routes match these filters. Try changing your selection.",
+    "card_ver": "View details for",
+    "fav_añadir": "Add to favourites",
+    "fav_quitar": "Remove from favourites"
+  },
+
+  "modal": {
+    "cerrar": "Close",
+    "escuchar": "Listen to description",
+    "pausar": "Pause",
+    "reanudar": "Resume",
+    "narrador": "Listen to description (human narrator)",
+    "pausar_narrador": "Pause narrator",
+    "reanudar_narrador": "Resume narrator",
+    "sin_media": "No images or videos",
+    "img_anterior": "Previous image",
+    "img_siguiente": "Next image",
+    "ver_pantalla": "View fullscreen",
+    "cerrar_pantalla": "Close fullscreen",
+    "cargando_tiempo": "Loading weather…",
+    "no_tiempo": "Could not load weather.",
+    "reintentar": "Retry",
+    "no_disponible": "Weather is not available at this time.",
+    "error_audio": "Could not load narrator audio.",
+    "dificultad": "Difficulty",
+    "duracion": "Duration",
+    "altitud": "Elevation"
+  },
+
+  "quiz": {
+    "badge": "🎯 Trivia",
+    "titulo": "How much do you know about Mallorca?",
+    "desc": "Test your knowledge of Mallorca's history, nature and culture.",
+    "naturaleza": "Nature",
+    "historia": "History",
+    "gastronomia": "Gastronomy",
+    "geografia": "Geography",
+    "fauna": "Wildlife",
+    "empezar": "Start Quiz",
+    "pregunta": "Question",
+    "comprueba": "Check",
+    "siguiente": "Next",
+    "salir": "Exit",
+    "correcto": "Correct! 🎉",
+    "incorrecto": "Incorrect. The answer is",
+    "selecciona_opcion": "Please select an option before checking.",
+    "confirmar_salir_titulo": "Are you sure you want to quit?",
+    "confirmar_salir_desc": "You will lose your progress and the questions will change.",
+    "confirmar_no": "No",
+    "confirmar_si": "Yes, quit",
+    "completado": "Quiz complete!",
+    "resultado": "You got",
+    "de_preguntas": "out of 10 questions.",
+    "salir_resultado": "Exit"
+  },
+
+  "nosotros": {
+    "badge": "👋 The team",
+    "titulo": "Who we are",
+    "desc": "Two students from UIB (Universitat de les Illes Balears)."
+  },
+
+  "contacto": {
+    "badge": "✉️ Contact",
+    "titulo": "Have a question?",
+    "desc": "Write to us if you know a route that should be here, have questions about the site or need help.",
+    "email_label": "Email",
+    "ubicacion_label": "Location",
+    "ubicacion_valor": "Mallorca, Balearic Islands",
+    "respuesta_label": "Response time",
+    "respuesta_valor": "Under 48 h",
+    "nombre": "Name",
+    "nombre_placeholder": "Your name",
+    "email": "Email",
+    "email_placeholder": "you@email.com",
+    "asunto": "Subject",
+    "asunto_default": "Select a subject",
+    "asunto_sugerir": "Suggest a route",
+    "asunto_error": "Error in a route",
+    "asunto_equipamiento": "Gear & tips",
+    "asunto_colaboracion": "Collaboration",
+    "asunto_otro": "Other",
+    "mensaje": "Message",
+    "mensaje_placeholder": "Tell us how we can help you...",
+    "enviar": "Send message"
+  },
+
+  "footer": {
+    "tagline": "Explore the island at your own pace",
+    "desc": "A hiking and nature guide to discover Mallorca beyond the beaches. All routes are up to date and reviewed by local hikers.",
+    "contacto": "Contact",
+    "respuesta": "We respond in under 48 h",
+    "ubicacion": "Mallorca, Balearic Islands, Spain"
+  },
+
+  "errores": {
+    "carga_rutas": "Could not load routes. Check your connection and try again.",
+    "algo_salio_mal": "Something went wrong",
+    "reintentar": "Retry"
+  },
+
+  "accesibilidad": {
+    "saltar_contenido": "Skip to main content",
+    "abrir_menu": "Open navigation menu",
+    "logo_alt": "Logo",
+    "mapa_aria": "Map of Mallorca",
+    "volver_arriba": "Back to top"
+  }
+}

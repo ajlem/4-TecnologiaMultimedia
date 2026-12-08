@@ -1,0 +1,165 @@
+{
+  "lang": "es",
+  "langLabel": "Español",
+  "dir": "ltr",
+
+  "nav": {
+    "inicio": "Inicio",
+    "rutas": "Rutas",
+    "quiz": "Quiz",
+    "nosotros": "Nosotros",
+    "contacto": "Contacto",
+    "login": "Iniciar sesión",
+    "perfil": "Mi perfil"
+  },
+
+  "hero": {
+    "kicker": "🌿 Mallorca a pie",
+    "h2_pre": "Descubre",
+    "h2_em": "Mallorca",
+    "h2_post": "andando",
+    "desc": "Más de 30 rutas señalizadas por la Sierra de Tramuntana, el Llevant, las calas ocultas y los pueblos del interior. Encuentra la ruta perfecta para ti y empieza a explorar.",
+    "stat_rutas": "Rutas",
+    "stat_niveles": "Niveles",
+    "stat_senderos": "De senderos",
+    "mapa_label": "Mallorca, Illes Balears"
+  },
+
+  "rutas": {
+    "titulo": "Rutas",
+    "subtitulo_pre": "Explora nuestras",
+    "subtitulo_em": "Rutas disponibles",
+    "desc": "Filtra y encuentra tu próxima aventura según dificultad, zona o duración.",
+    "filtros": {
+      "dificultad": "Dificultad",
+      "dificultad_todas": "Todas",
+      "facil": "Fácil",
+      "moderada": "Moderada",
+      "dificil": "Difícil",
+      "experto": "Experto",
+      "km_max": "Km máx:",
+      "duracion_max": "Duración máx:",
+      "horas": "h",
+      "tipo": "Tipo",
+      "tipo_todos": "Todos",
+      "circular": "Circular",
+      "lineal": "Lineal",
+      "favoritos": "Solo favoritos",
+      "pedra_sec": "Rutas Pedra en Sec",
+      "reset": "Reset",
+      "reset_aria": "Restablecer filtros"
+    },
+    "mostrando": "Mostrando",
+    "mostrando_rutas": "rutas",
+    "pagina": "Página",
+    "de": "de",
+    "badge_pedra": "Ruta Pedra en Sec",
+    "sin_resultados": "No hay rutas con estos filtros. Prueba a cambiar la selección.",
+    "card_ver": "Ver detalles de",
+    "fav_añadir": "Añadir a favoritos",
+    "fav_quitar": "Quitar de favoritos"
+  },
+
+  "modal": {
+    "cerrar": "Cerrar",
+    "escuchar": "Escuchar descripción",
+    "pausar": "Pausar",
+    "reanudar": "Reanudar",
+    "narrador": "Escuchar descripción (narrador humano)",
+    "pausar_narrador": "Pausar narrador",
+    "reanudar_narrador": "Reanudar narrador",
+    "sin_media": "Sin imágenes ni vídeos",
+    "img_anterior": "Imagen anterior",
+    "img_siguiente": "Imagen siguiente",
+    "ver_pantalla": "Ver en pantalla completa",
+    "cerrar_pantalla": "Cerrar pantalla completa",
+    "cargando_tiempo": "Cargando el tiempo…",
+    "no_tiempo": "No se pudo cargar el tiempo.",
+    "reintentar": "Reintentar",
+    "no_disponible": "El tiempo no está disponible en este momento.",
+    "error_audio": "No se pudo cargar el audio del narrador.",
+    "dificultad": "Dificultad",
+    "duracion": "Duración",
+    "altitud": "Altitud"
+  },
+
+  "quiz": {
+    "badge": "🎯 Trivia",
+    "titulo": "¿Cuánto sabes de Mallorca?",
+    "desc": "Pon a prueba tus conocimientos sobre la historia, la naturaleza y la cultura de Mallorca.",
+    "naturaleza": "Naturaleza",
+    "historia": "Historia",
+    "gastronomia": "Gastronomía",
+    "geografia": "Geografía",
+    "fauna": "Fauna",
+    "empezar": "Empezar el Quiz",
+    "pregunta": "Pregunta",
+    "comprueba": "Comprueba",
+    "siguiente": "Siguiente",
+    "salir": "Salir",
+    "correcto": "¡Correcto! 🎉",
+    "incorrecto": "Incorrecto. La respuesta es",
+    "selecciona_opcion": "Selecciona una opción antes de comprobar.",
+    "confirmar_salir_titulo": "¿Seguro que quieres salir?",
+    "confirmar_salir_desc": "Perderás tu progreso y las preguntas cambiarán.",
+    "confirmar_no": "No",
+    "confirmar_si": "Sí, salir",
+    "completado": "¡Quiz completado!",
+    "resultado": "Has acertado",
+    "de_preguntas": "de 10 preguntas.",
+    "salir_resultado": "Salir"
+  },
+
+  "nosotros": {
+    "badge": "👋 El equipo",
+    "titulo": "Quiénes somos",
+    "desc": "Dos estudiantes de la UIB (Universitat de les Illes Balears)."
+  },
+
+  "contacto": {
+    "badge": "✉️ Contacto",
+    "titulo": "¿Tienes alguna pregunta?",
+    "desc": "Escríbenos si conoces una ruta que debería estar aquí, tienes dudas sobre la web o necesitas ayuda.",
+    "email_label": "Email",
+    "ubicacion_label": "Ubicación",
+    "ubicacion_valor": "Mallorca, Illes Balears",
+    "respuesta_label": "Respuesta",
+    "respuesta_valor": "Menos de 48 h",
+    "nombre": "Nombre",
+    "nombre_placeholder": "Tu nombre",
+    "email": "Email",
+    "email_placeholder": "tu@email.com",
+    "asunto": "Asunto",
+    "asunto_default": "Selecciona un asunto",
+    "asunto_sugerir": "Sugerir una ruta",
+    "asunto_error": "Error en una ruta",
+    "asunto_equipamiento": "Equipamiento y consejos",
+    "asunto_colaboracion": "Colaboración",
+    "asunto_otro": "Otro",
+    "mensaje": "Mensaje",
+    "mensaje_placeholder": "Cuéntanos en qué podemos ayudarte...",
+    "enviar": "Enviar mensaje"
+  },
+
+  "footer": {
+    "tagline": "Explora la isla a tu ritmo",
+    "desc": "Una guía de senderismo y naturaleza para descubrir Mallorca más allá de las playas. Todas las rutas están actualizadas y revisadas por senderistas locales.",
+    "contacto": "Contacto",
+    "respuesta": "Respondemos en menos de 48 h",
+    "ubicacion": "Mallorca, Illes Balears, España"
+  },
+
+  "errores": {
+    "carga_rutas": "No se pudieron cargar las rutas. Comprueba tu conexión e inténtalo de nuevo.",
+    "algo_salio_mal": "Algo salió mal",
+    "reintentar": "Reintentar"
+  },
+
+  "accesibilidad": {
+    "saltar_contenido": "Saltar al contenido principal",
+    "abrir_menu": "Abrir menú de navegación",
+    "logo_alt": "Logo",
+    "mapa_aria": "Mapa de Mallorca",
+    "volver_arriba": "Volver arriba"
+  }
+}

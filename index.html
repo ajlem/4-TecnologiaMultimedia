@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Rutas de Mallorca</title>
+  <meta name="description" content="Descubre más de 30 rutas de senderismo en Mallorca. Sierra de Tramuntana, calas, pueblos y naturaleza. Guía actualizada con filtros por dificultad y zona.">
+  <meta name="keywords" content="senderismo Mallorca, rutas Mallorca, trekking Tramuntana, excursiones Mallorca, naturaleza Baleares">
+
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Rutas de Mallorca",
+        "url": "https://www.rutasmallorca.online",
+        "description": "Descubre más de 30 rutas de senderismo en Mallorca. Sierra de Tramuntana, calas, pueblos y naturaleza.",
+        "inLanguage": "es",
+        "publisher": {
+          "@id": "https://www.rutasmallorca.online/#organizacion"
+        }
+      },
+      {
+        "@id": "https://www.rutasmallorca.online/#organizacion",
+        "@type": "Organization",
+        "name": "Rutas de Mallorca",
+        "url": "https://www.rutasmallorca.online",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.rutasmallorca.online/assets/img/logo-mallorca.webp",
+          "width": 40,
+          "height": 32
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "hola@rutasmallorca.online",
+          "contactType": "customer service",
+          "availableLanguage": ["Spanish"]
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Favicons -->
+  <link href="assets/img/logo-mallorca.webp" rel="icon">
+
+  <link rel="preconnect" href="https://rutasmallorca-1e966.firebaseapp.com">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Poppins:wght@400;600;700&family=Raleway:wght@400;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=..."></noscript>
+
+  <link rel="preload" href="assets/vendor/bootstrap/css/bootstrap.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="assets/vendor/bootstrap-icons/bootstrap-icons.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="assets/css/i18n-switcher.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="assets/css/main.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/i18n-switcher.min.css">
+    <link rel="stylesheet" href="assets/css/main.min.css">
+  </noscript>
+</head>
+
+<body class="index-page">
+
+<!-- Enlace para saltar al contenido principal -->
+<a href="#main-content" class="skip-link" data-i18n="accesibilidad.saltar_contenido">Saltar al contenido principal</a>
+
+<header id="header" class="header d-flex align-items-center fixed-top" role="banner">
+  <div class="container position-relative d-flex align-items-center justify-content-between">
+
+    <a href="#travel-hero" class="logo d-flex align-items-center me-auto me-xl-0" tabindex="0">
+      <img src="assets/img/logo-mallorca.webp" data-i18n-attr="alt:accesibilidad.logo_alt" alt="Figura de Mallorca" width="40" height="32" fetchpriority="high" />
+      <h1 class="sitename">Rutas de Mallorca</h1>
+    </a>
+
+    <nav id="navmenu" class="navmenu" aria-label="Navegación principal" role="navigation">
+      <ul role="menubar">
+        <li role="none"><a href="#travel-hero" class="active" tabindex="0" role="menuitem" data-i18n="nav.inicio">Inicio</a></li>
+        <li role="none"><a href="#featured-destinations" tabindex="0" role="menuitem" data-i18n="nav.rutas">Rutas</a></li>
+        <li role="none"><a href="#call-to-action" tabindex="0" role="menuitem" data-i18n="nav.quiz">Quiz</a></li>
+        <li role="none"><a href="#nosotros" tabindex="0" role="menuitem" data-i18n="nav.nosotros">Nosotros</a></li>
+        <li role="none"><a href="#contacto" tabindex="0" role="menuitem" data-i18n="nav.contacto">Contacto</a></li>
+      </ul>
+      <i class="mobile-nav-toggle d-xl-none bi bi-list" tabindex="0"
+         data-i18n-attr="aria-label:accesibilidad.abrir_menu"
+         aria-label="Abrir menú de navegación"></i>
+    </nav>
+
+    <!-- El selector de idioma se inyecta aquí automáticamente por i18n.js -->
+
+    <a class="btn-getstarted" id="btn-google-login" href="#" tabindex="0"
+       data-i18n="nav.login">Iniciar sesión</a>
+
+  </div>
+</header>
+
+  <main class="main" id="main-content" role="main">
+
+<!-- Travel Hero Section -->
+<section id="travel-hero" class="travel-hero section" aria-labelledby="travel-hero-title">
+  <div class="container">
+    <div class="row hero-inner align-items-center justify-content-center">
+      <div class="col-lg-6 hero-text mb-4 mb-lg-0">
+        <span class="hero-kicker" data-i18n="hero.kicker">🌿 Mallorca a pie</span>
+        <h2 id="travel-hero-title">
+          <span data-i18n="hero.h2_pre">Descubre</span>
+          <em data-i18n="hero.h2_em">Mallorca</em>
+          <span data-i18n="hero.h2_post">andando</span>
+        </h2>
+        <p data-i18n="hero.desc">Más de 30 rutas señalizadas por la Sierra de Tramuntana, el Llevant, las calas ocultas y los pueblos del interior. Encuentra la ruta perfecta para ti y empieza a explorar.</p>
+        <div class="hero-stats d-flex mt-4">
+          <div class="hero-stat text-center">
+            <strong>30</strong>
+            <span data-i18n="hero.stat_rutas">Rutas</span>
+          </div>
+          <div class="hero-stat text-center">
+            <strong>4</strong>
+            <span data-i18n="hero.stat_niveles">Niveles</span>
+          </div>
+          <div class="hero-stat text-center">
+            <strong>400 km</strong>
+            <span data-i18n="hero.stat_senderos">De senderos</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 d-flex justify-content-center align-items-center">
+        <div class="map-container">
+          <div id="map"
+              data-map="true"
+              style="width:100%; height:350px; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.08);
+                      background: url('assets/img/mapa-placeholder.webp') center/cover no-repeat;"
+              role="region"
+              data-i18n-attr="aria-label:accesibilidad.mapa_aria"
+              aria-label="Mapa de Mallorca" tabindex="0">
+          </div>
+          <div class="map-label mt-2">
+            <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+            <span class="visually-hidden">Ubicación: </span>
+            <span data-i18n="hero.mapa_label">Mallorca, Illes Balears</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Destinations Section -->
+<section id="featured-destinations" class="featured-destinations section mallorca-routes-section" aria-labelledby="rutas-title">
+  <div class="container">
+    <div class="section-title text-center mb-4">
+      <h2 id="rutas-title" data-i18n="rutas.titulo">Rutas</h2>
+      <div>
+        <span data-i18n="rutas.subtitulo_pre">Explora nuestras</span>
+        <span class="description-title" data-i18n="rutas.subtitulo_em">Rutas disponibles</span>
+      </div>
+      <p class="mt-2" data-i18n="rutas.desc">
+        Filtra y encuentra tu próxima aventura según dificultad, zona o duración.
+      </p>
+    </div>
+
+    <!-- Filtros -->
+    <div class="row g-3 align-items-end mb-4 mallorca-filtros">
+
+      <div class="col-lg-2 col-md-4">
+        <label class="form-label" for="fil-dificultad" data-i18n="rutas.filtros.dificultad">Dificultad</label>
+        <select id="fil-dificultad" class="form-select">
+          <option value="" data-i18n="rutas.filtros.dificultad_todas">Todas</option>
+          <option value="Fácil"    data-i18n="rutas.filtros.facil">Fácil</option>
+          <option value="Moderada" data-i18n="rutas.filtros.moderada">Moderada</option>
+          <option value="Difícil"  data-i18n="rutas.filtros.dificil">Difícil</option>
+          <option value="Experto"  data-i18n="rutas.filtros.experto">Experto</option>
+        </select>
+      </div>
+
+      <div class="col-lg-2 col-md-4">
+        <label class="form-label" for="fil-km">
+          <span data-i18n="rutas.filtros.km_max">Km máx:</span>
+          <span id="val-km">∞</span>
+        </label>
+        <input type="range" id="fil-km" class="form-range" min="2" max="30" step="1" value="30">
+      </div>
+
+      <div class="col-lg-2 col-md-4">
+        <label class="form-label" for="fil-h">
+          <span data-i18n="rutas.filtros.duracion_max">Duración máx:</span>
+          <span id="val-h">∞</span>
+          <span data-i18n="rutas.filtros.horas">h</span>
+        </label>
+        <input type="range" id="fil-h" class="form-range" min="1" max="10" step="1" value="10">
+      </div>
+
+      <div class="col-lg-2 col-md-4">
+        <label class="form-label" for="fil-tipo" data-i18n="rutas.filtros.tipo">Tipo</label>
+        <select id="fil-tipo" class="form-select">
+          <option value=""          data-i18n="rutas.filtros.tipo_todos">Todos</option>
+          <option value="Circular"  data-i18n="rutas.filtros.circular">Circular</option>
+          <option value="Lineal"    data-i18n="rutas.filtros.lineal">Lineal</option>
+        </select>
+      </div>
+
+      <div class="col-lg-2 col-md-4 d-flex flex-column justify-content-end">
+        <div class="form-check form-switch mb-2">
+          <input class="form-check-input" type="checkbox" id="fil-solo-favoritos">
+          <label class="form-check-label" for="fil-solo-favoritos">
+            <i class="bi bi-heart-fill" style="color:#b85c00;"></i>
+            <span data-i18n="rutas.filtros.favoritos">Solo favoritos</span>
+          </label>
+        </div>
+        <div class="form-check form-switch">
+          <input class="form-check-input" type="checkbox" id="fil-pedra-sec">
+          <label class="form-check-label" for="fil-pedra-sec">
+            <i class="bi bi-stone" style="color:#5a7a47;"></i>
+            <span data-i18n="rutas.filtros.pedra_sec">Rutas Pedra en Sec</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 text-md-end">
+        <button id="btn-reset" class="btn btn-outline-secondary w-100" type="button"
+                data-i18n-attr="aria-label:rutas.filtros.reset_aria">
+          <i class="bi bi-x-circle" aria-hidden="true"></i>
+          <span data-i18n="rutas.filtros.reset">Reset</span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Info -->
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <p class="mb-0" aria-live="polite">
+        <span data-i18n="rutas.mostrando">Mostrando</span>
+        <strong id="conteo-rutas">—</strong>
+        <span data-i18n="rutas.mostrando_rutas">rutas</span>
+      </p>
+      <small id="pag-info" class="text-muted"></small>
+    </div>
+
+    <!-- Grid dinámico -->
+    <div class="row gy-4" id="rutas-grid" aria-live="polite"></div>
+
+    <!-- Paginación -->
+    <div class="d-flex justify-content-center mt-4" id="paginacion"
+         aria-label="Paginación de rutas" role="navigation"></div>
+
+  </div>
+</section>
+
+<!-- Quiz Section -->
+<section id="call-to-action" class="call-to-action section" aria-labelledby="quiz-title">
+  <div class="container">
+    <div class="quiz-inner mx-auto text-center py-5" style="max-width:600px;">
+      <span class="section-badge d-inline-block mb-2"
+            style="font-size:1.2rem;background:#eafbe7;color:#3a5d3a;padding:.3em 1em;border-radius:1em;"
+            data-i18n="quiz.badge">🎯 Trivia</span>
+      <h2 class="mb-3" id="quiz-title" data-i18n="quiz.titulo">¿Cuánto sabes de Mallorca?</h2>
+      <p class="mb-4" data-i18n="quiz.desc">Pon a prueba tus conocimientos sobre la historia, la naturaleza y la cultura de Mallorca.</p>
+
+      <div class="quiz-iconos d-flex justify-content-center gap-3 mb-4 flex-wrap">
+        <div class="quiz-icono d-flex flex-column align-items-center">
+          <span style="font-size:2rem;" role="img" aria-label="Naturaleza">🏔️</span>
+          <span class="small" data-i18n="quiz.naturaleza">Naturaleza</span>
+        </div>
+        <div class="quiz-icono d-flex flex-column align-items-center">
+          <span style="font-size:2rem;" role="img" aria-label="Historia">🏛️</span>
+          <span class="small" data-i18n="quiz.historia">Historia</span>
+        </div>
+        <div class="quiz-icono d-flex flex-column align-items-center">
+          <span style="font-size:2rem;" role="img" aria-label="Gastronomía">🍋</span>
+          <span class="small" data-i18n="quiz.gastronomia">Gastronomía</span>
+        </div>
+        <div class="quiz-icono d-flex flex-column align-items-center">
+          <span style="font-size:2rem;" role="img" aria-label="Geografía">🗺️</span>
+          <span class="small" data-i18n="quiz.geografia">Geografía</span>
+        </div>
+        <div class="quiz-icono d-flex flex-column align-items-center">
+          <span style="font-size:2rem;" role="img" aria-label="Fauna">🦅</span>
+          <span class="small" data-i18n="quiz.fauna">Fauna</span>
+        </div>
+      </div>
+
+      <button class="btn btn-success btn-iniciar-quiz px-4 py-2 mb-2" id="btn-quiz" type="button"
+              data-i18n-attr="aria-label:quiz.empezar">
+        <i class="bi bi-play-circle-fill me-2" aria-hidden="true"></i>
+        <span data-i18n="quiz.empezar">Empezar el Quiz</span>
+      </button>
+      <div id="modal-quiz-root" style="display:none;"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Nosotros -->
+<section id="nosotros" class="section" aria-labelledby="nosotros-title">
+  <div class="section-inner">
+    <div class="section-header fade-up visible">
+      <span class="section-badge" data-i18n="nosotros.badge">👋 El equipo</span>
+      <h2 id="nosotros-title" data-i18n="nosotros.titulo">Quiénes somos</h2>
+      <p data-i18n="nosotros.desc">Dos estudiantes de la UIB (Universitat de les Illes Balears).</p>
+    </div>
+
+    <div class="nosotros-grid fade-up visible">
+      <div class="persona-card">
+        <div class="persona-avatar">
+          <img src="assets/img/alumno1.webp" alt="Avatar de Antoni Jaume" loading="lazy">
+        </div>
+        <h3>Antoni Jaume</h3>
+        <div class="persona-social">
+          <a href="https://github.com/ajl784" title="GitHub"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+      <div class="persona-card">
+        <div class="persona-avatar">
+          <img src="assets/img/alumno2.webp" alt="Avatar de Jiasheng Liu" loading="lazy">
+        </div>
+        <h3>Jiasheng Liu</h3>
+        <div class="persona-social">
+          <a href="https://github.com/LiuNotAnAngel" title="GitHub"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contacto -->
+<section id="contacto" class="section" aria-labelledby="contacto-title">
+  <div class="section-inner">
+    <div class="section-header fade-up visible">
+      <span class="section-badge" data-i18n="contacto.badge">✉️ Contacto</span>
+      <h2 id="contacto-title" data-i18n="contacto.titulo">¿Tienes alguna pregunta?</h2>
+      <p data-i18n="contacto.desc">Escríbenos si conoces una ruta que debería estar aquí, tienes dudas sobre la web o necesitas ayuda.</p>
+    </div>
+
+    <div class="contacto-wrap fade-up visible">
+      <div class="contacto-info">
+        <div class="contacto-info-item">
+          <i class="bi bi-envelope"></i>
+          <div>
+            <p data-i18n="contacto.email_label">Email</p>
+            <p>hola@rutasmallorca.online</p>
+          </div>
+        </div>
+        <div class="contacto-info-item">
+          <i class="bi bi-geo-alt"></i>
+          <div>
+            <p data-i18n="contacto.ubicacion_label">Ubicación</p>
+            <p data-i18n="contacto.ubicacion_valor">Mallorca, Illes Balears</p>
+          </div>
+        </div>
+        <div class="contacto-info-item">
+          <i class="bi bi-clock"></i>
+          <div>
+            <p data-i18n="contacto.respuesta_label">Respuesta</p>
+            <p data-i18n="contacto.respuesta_valor">Menos de 48 h</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contacto-form" role="form" aria-labelledby="contacto-title">
+        <div class="form-row">
+          <div class="form-grupo">
+            <label for="cf-nombre" data-i18n="contacto.nombre">Nombre</label>
+            <input type="text" id="cf-nombre"
+                   data-i18n-attr="placeholder:contacto.nombre_placeholder"
+                   placeholder="Tu nombre" aria-required="true" required autocomplete="name">
+          </div>
+          <div class="form-grupo">
+            <label for="cf-email" data-i18n="contacto.email">Email</label>
+            <input type="email" id="cf-email"
+                   data-i18n-attr="placeholder:contacto.email_placeholder"
+                   placeholder="tu@email.com" aria-required="true" required autocomplete="email">
+          </div>
+        </div>
+        <div class="form-grupo">
+          <label for="cf-asunto" data-i18n="contacto.asunto">Asunto</label>
+          <select id="cf-asunto" aria-required="true" required>
+            <option value=""  data-i18n="contacto.asunto_default">Selecciona un asunto</option>
+            <option          data-i18n="contacto.asunto_sugerir">Sugerir una ruta</option>
+            <option          data-i18n="contacto.asunto_error">Error en una ruta</option>
+            <option          data-i18n="contacto.asunto_equipamiento">Equipamiento y consejos</option>
+            <option          data-i18n="contacto.asunto_colaboracion">Colaboración</option>
+            <option          data-i18n="contacto.asunto_otro">Otro</option>
+          </select>
+        </div>
+        <div class="form-grupo">
+          <label for="cf-mensaje" data-i18n="contacto.mensaje">Mensaje</label>
+          <textarea id="cf-mensaje"
+                    data-i18n-attr="placeholder:contacto.mensaje_placeholder"
+                    placeholder="Cuéntanos en qué podemos ayudarte..."
+                    aria-required="true" required></textarea>
+        </div>
+        <button class="btn-enviar" type="submit" id="btn-enviar"
+                data-i18n-attr="aria-label:contacto.enviar">
+          <i class="bi bi-send" aria-hidden="true"></i>
+          <span data-i18n="contacto.enviar">Enviar mensaje</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer id="footer" class="footer position-relative dark-background" role="contentinfo">
+    <div class="container py-5">
+      <div class="row justify-content-between align-items-start g-4">
+        <div class="col-lg-5 col-md-6 mb-4 mb-lg-0">
+          <div class="d-flex align-items-center mb-3">
+            <span class="me-3" style="color:#a8d5a2;font-size:2rem;"><i class="bi bi-tree-fill"></i></span>
+            <div>
+              <h1 class="mb-0" style="color:#a8d5a2;font-size:1.3rem;">Rutas Mallorca</h1>
+            </div>
+          </div>
+          <p class="text-light mb-4" style="max-width:420px;" data-i18n="footer.desc">
+            Una guía de senderismo y naturaleza para descubrir Mallorca más allá de las playas.
+          </p>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h1 class="mb-0" style="color:#a8d5a2;font-size:1.3rem;">Contacto</h1>
+          <div class="d-flex align-items-start mb-2">
+            <i class="bi bi-envelope me-2" style="font-size:1.2rem;color:#a8d5a2;"></i>
+            <p class="mb-0 text-light">contacto@rutasmallorca.online</p>
+          </div>
+          <div class="d-flex align-items-start mb-2">
+            <i class="bi bi-geo-alt me-2" style="font-size:1.2rem;color:#a8d5a2;"></i>
+            <p class="mb-0 text-light" data-i18n="footer.ubicacion">Mallorca, Illes Balears, España</p>
+          </div>
+          <div class="d-flex align-items-start">
+            <i class="bi bi-clock me-2" style="font-size:1.2rem;color:#a8d5a2;"></i>
+            <p class="mb-0 text-light" data-i18n="footer.respuesta">Respondemos en menos de 48 h</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"
+     data-i18n-attr="aria-label:accesibilidad.volver_arriba" aria-label="Volver arriba">
+    <i class="bi bi-arrow-up-short" aria-hidden="true"></i>
+  </a>
+
+  <!-- Preloader -->
+  <div id="preloader" aria-hidden="true"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    window.FIREBASE_CONFIG = {
+      apiKey: "YOUR_FIREBASE_API_KEY",
+      authDomain: "rutasmallorca-1e966.firebaseapp.com",
+      projectId: "rutasmallorca-1e966",
+      storageBucket: "rutasmallorca-1e966.firebasestorage.app",
+      messagingSenderId: "792062742966",
+      appId: "1:792062742966:web:4daa7b0da21be6ee8bb117",
+      measurementId: "G-P832WJKZ2M"
+    };
+  </script>
+
+  <!-- i18n se carga antes que el resto de scripts. -->
+  <script src="assets/js/i18n.min.js"></script>
+
+  <script type="module" src="assets/js/gestorUsuarios.min.js"></script>
+
+  <script>
+    function cuandoGestorListo(callback) {
+      if (window.GestorUsuarios) {
+        callback();
+      } else {
+        const checkInterval = setInterval(() => {
+          if (window.GestorUsuarios) {
+            clearInterval(checkInterval);
+            callback();
+          }
+        }, 50);
+      }
+    }
+
+    cuandoGestorListo(() => {
+      window.onAuthChange = function(user) {
+        const btn = document.getElementById('btn-google-login');
+        if (!btn) return;
+        if (user) {
+          const perfilLabel = I18n.t('nav.perfil');
+          btn.textContent = `${perfilLabel} (${user.displayName || user.email})`;
+          btn.setAttribute('aria-label', 'Cerrar sesión de Google');
+        } else {
+          btn.textContent = I18n.t('nav.login');
+          btn.setAttribute('aria-label', I18n.t('nav.login'));
+        }
+        if (typeof renderizarRutas === 'function') renderizarRutas();
+      };
+    });
+  </script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.min.js"></script>
+
+  <!-- Quiz Modal Script -->
+  <script src="assets/js/gestorQuiz.min.js"></script>
+
+  <!-- Generación de mapa Leaflet en el hero -->
+  <script src="assets/js/mapaHero.min.js"></script>
+
+  <!-- Filtros y tarjetas de rutas -->
+  <script src="assets/js/gestorRutas.min.js"></script>
+
+  <!-- Gestión del formulario de contacto -->
+  <script src="assets/js/gestionContacto.js"></script>
+
+</body>
+
+</html>
